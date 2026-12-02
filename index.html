@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Puerto Rican food traditions and a Humboldt Park story about Papa's Cache Sabroso.">
+<title>A Taste of Puerto Rico | Food, Family & Tradition</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#home">A Taste of Puerto Rico</a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#wheel">Explore the Food</a>
+    <a href="#story">Read the Story</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <p class="location">HUMBOLDT PARK · CHICAGO</p>
+    <h1>A Taste of Puerto Rico</h1>
+    <p class="hero-description">Explore the flavors, family traditions and stories that keep Puerto Rican food culture alive in Chicago. Spin the wheel or choose a dish to get started.</p>
+    <a class="hero-link" href="#wheel">A little flavor, a lot of history <span>↓</span></a>
+  </div>
+</section>
+
+<section class="menu-section" id="wheel">
+  <div class="section-heading">
+    <p class="eyebrow">EXPLORE PUERTO RICAN FOOD</p>
+    <h2>What's on the Menu?</h2>
+    <p>From arroz con gandules to the Chicago-born jibarito, discover six dishes connected to Puerto Rican food traditions.</p>
+  </div>
+  <div class="wheel-area">
+    <div class="wheel-shell">
+      <div class="wheel" id="food-wheel" aria-label="Interactive food wheel with six dishes">
+        <div class="wheel-label label-arroz">Arroz con<br>Gandules</div>
+        <div class="wheel-label label-jibarito">Jibarito</div>
+        <div class="wheel-label label-pollo">Pollo Chon</div>
+        <div class="wheel-label label-tostones">Tostones</div>
+        <div class="wheel-label label-chuletas">Chuletas<br>Fritas</div>
+        <div class="wheel-label label-yuca">Yuca</div>
+        <div class="wheel-hub">🇵🇷</div>
+      </div>
+      <button class="spin-button" id="spin-button">Spin the wheel</button>
+    </div>
+    <p class="choose-note">Or choose a dish below to explore it directly.</p>
+  </div>
+
+  <div class="dish-explorer">
+    <div class="dish-title-row">
+      <span class="small-rule"></span>
+      <p class="eyebrow">A DISH TO DISCOVER</p>
+      <span class="small-rule"></span>
+    </div>
+    <div class="dish-detail">
+      <div class="dish-visual">
+        <img id="dish-image" src="assets/arroz-illustration.svg" alt="Illustration representing arroz con gandules">
+        <p class="photo-credit" id="dish-credit">Dish illustration</p>
+      </div>
+      <div class="dish-text">
+        <p class="eyebrow">PUERTO RICAN FAVORITE</p>
+        <h3 id="dish-name">Choose a dish</h3>
+        <p id="dish-description">Spin the wheel or select one of the dishes below to learn a little more about it.</p>
+      </div>
+    </div>
+    <div class="dish-buttons" aria-label="Choose a dish">
+      <p>Choose a dish</p>
+      <div class="button-list">
+        <button data-dish="arroz">Arroz con Gandules</button>
+        <button data-dish="jibarito">Jibarito</button>
+        <button data-dish="pollo">Pollo Chon</button>
+        <button data-dish="tostones">Tostones</button>
+        <button data-dish="chuletas">Chuletas Fritas</button>
+        <button data-dish="yuca">Yuca</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature-band">
+  <div class="feature-copy">
+    <p class="eyebrow">BEYOND THE PLATE</p>
+    <h2>Meet the Man Behind the Magic</h2>
+    <p>At Papa's Cache Sabroso, Victor “Papa Pollo” Garcia brings together bold flavors, family and a belief that Puerto Rican food can travel far beyond the island.</p>
+    <a href="#story" class="story-button">Read the Story <span>→</span></a>
+  </div>
+  <div class="feature-photo">
+    <img src="assets/victor-papa-garcia.webp" alt="Victor “Papa Pollo” Garcia waves from the entrance of Papa's Cache Sabroso">
+  </div>
+</section>
+
+<article class="story-section" id="story">
+  <header class="story-heading">
+    <p class="eyebrow">A HUMBOLDT PARK FOOD STORY</p>
+    <h2>The Magic Behind Papa's Puerto Rican Kitchen</h2>
+    <p class="story-deck">At Papa’s Cache Sabroso in Humboldt Park, Victor “Papa Pollo” Garcia serves more than traditional Puerto Rican dishes. Through family recipes, signature flavors and a love for cooking, he keeps his culture alive one plate at a time.</p>
+    <p class="byline">By CiCi Thurman</p>
+  </header>
+
+  <figure class="story-figure wide-figure">
+    <img src="assets/humboldt-park-flags.webp" alt="The Puerto Rican flag sculpture along Division Street in Humboldt Park, Chicago.">
+    <figcaption>The Puerto Rican flag sculpture is a landmark in Humboldt Park, a neighborhood with deep Puerto Rican roots. Photo by CiCi Thurman.</figcaption>
+  </figure>
+
+  <div class="story-body">
+    <p>When Victor “Papa Pollo” Garcia is asked how he gives his chicken the flavor of pork without using any meat, his answer is simple: “Magic.”</p>
+    <p>Garcia, 72, has spent decades perfecting the flavors that keep customers coming back to Papa’s Cache Sabroso in Humboldt Park. His rotisserie-style chicken, known as Pollo Chon, is seasoned to taste like pork, without containing any. His arroz con gandules is also prepared without meat, giving customers who don't eat meat an opportunity to enjoy the Puerto Rican dish.</p>
+    <p>For Garcia, cooking is more than following a recipe. It is about tradition, family and making food with love.</p>
+  </div>
+
+  <figure class="story-figure portrait-figure">
+    <img src="assets/victor-papa-garcia.webp" alt="Victor “Papa Pollo” Garcia waves from the entrance of Papa's Cache Sabroso.">
+    <figcaption>Victor “Papa Pollo” Garcia, owner of Papa’s Cache Sabroso in Humboldt Park. Photo by CiCi Thurman.</figcaption>
+  </figure>
+
+  <div class="story-body">
+    <p>Garcia was born in Puerto Rico and moved to Humboldt Park when he was 2 years old. His introduction to the restaurant business came through his older brother, “Johnny Taco,” who owned El Cache Sabroso. Garcia said his brother operated 14 restaurants during the 1970s and taught him how to cook.</p>
+    <p>When Garcia opened Papa’s Cache Sabroso in 2002, he wanted something different from his brother’s restaurant. He felt the menu at El Cache Sabroso had too many options and wanted to offer a more condensed selection.</p>
+    <p>Garcia considers the chicken dinner the most important item on his menu. He also recommends the chicken jibarito. He compared the jibarito to a hot dog, explaining that everyone seems to be making one. His chicken, however, is what he believes sets his restaurant apart.</p>
+  </div>
+
+  <figure class="story-figure portrait-figure">
+    <img src="assets/pollo-chon-rotisserie-chicken.webp" alt="Whole chickens roast on a rotisserie over an open flame.">
+    <figcaption>Rotisserie chicken cooking at Papa’s Cache Sabroso. Photo by CiCi Thurman.</figcaption>
+  </figure>
+
+  <div class="story-body">
+    <p>Family is the heart of the restaurant. Garcia has 12 grandchildren and 13 great-grandchildren, and his wife has been by his side for 47 years. “My wife is my life,” he said.</p>
+    <p>Their daughter, Veronica Berroa, 42, has worked at the restaurant since she was 17. For Berroa, continuing her family’s work is deeply personal.</p>
+    <p>“It means everything to me to carry on my family’s legacy.”</p>
+    <p>She wants customers to feel comfortable the moment they walk through the door. “My home is your home,” Berroa said.</p>
+    <p>Whether they come for the chicken, arroz con gandules or maduros, customers find a place that feels like home.</p>
+    <p>Like Gizelle Vele, a 20-year-old college student whose father once worked at the restaurant. Vele visits nearly every two weeks and considers it her favorite place to eat. “The food is yummy, I can’t live without the maduros,” she said. Her usual order is a two-piece chicken dinner with arroz con gandules and maduros.</p>
+    <p>Garcia hopes younger generations will develop a stronger appreciation for cooking and put more effort into learning how to prepare food. He believes Puerto Rican cuisine is not defined solely by where a dish is made.</p>
+    <p>Opinions may vary, he said, but a dish can still be Puerto Rican when it uses traditional spices and is made with love.</p>
+    <p>Garcia thinks a Puerto Rican dish is not limited to the island. It lives in the recipes people carry with them, the flavors they preserve and the families who continue to share them.</p>
+    <p class="last-line">At Papa’s Cache Sabroso, that tradition is still being served, one plate at a time.</p>
+  </div>
+</article>
+</main>
+
+<footer>
+  <p>A Taste of Puerto Rico</p>
+  <span>An interactive food and culture experience · By CiCi Thurman</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
